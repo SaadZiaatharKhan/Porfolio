@@ -10,7 +10,7 @@ const ImageCarousel = ({ images }) => {
 
   const carouselStyle = useMemo(() => ({
     transformStyle: 'preserve-3d',
-    animation: `rotate ${70 / (numImages / 8)}s linear infinite`,
+    animation: `rotate ${15 / (numImages / 8)}s linear infinite`,
   }), [numImages]);
 
   const getTransform = (index) => {
