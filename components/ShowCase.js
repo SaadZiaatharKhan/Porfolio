@@ -6,6 +6,7 @@ import AgriguardianWeb from "@/public/images/AgriguardianWeb.png";
 import CareConnect from "@/public/images/CareConnect.png";
 import EchoGuide from "@/public/images/EchoGuide.jpg";
 import Zoo from "@/public/images/Zoo.png";
+import HealthVision from "@/public/images/HealthVision.png";
 
 export function ShowCase() {
   const testimonials = [
@@ -48,6 +49,14 @@ export function ShowCase() {
       designation: "React, Three.js, React-three/fiber, React-three/drei",
       src: Zoo,
       github: "https://github.com/SaadZiaatharKhan/Zoo",
+    },
+    {
+      quote:
+        "HealthVision AI is built to support healthcare professionals in diagnosing conditions using both medical images (e.g., X-rays, CT scans) and patient text records.",
+      name: "HealthVision AI",
+      designation: "React, JavaScript, TailwindCSS, Gemini API",
+      src: HealthVision,
+      github: "https://github.com/SaadZiaatharKhan/HealthVision-AI",
     },
   ];
 
